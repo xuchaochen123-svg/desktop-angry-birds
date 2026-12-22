@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.desktop_angry_birds_scores.json
